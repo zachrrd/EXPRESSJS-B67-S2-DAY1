@@ -1,0 +1,20 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fafafa; 
+    color: #333333;
+    padding-bottom: 70px;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #0d6efd; 
+}
