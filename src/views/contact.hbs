@@ -1,48 +1,76 @@
 <div class="container py-5">
-    <div class="row justify-content-center">
-        <div class="col-lg-10">
-            <div class="row g-5 bg-white shadow-sm p-4 p-md-5" style="border-radius: 24px;">
-                
-                <div class="col-md-5">
-                    <h2 class="fw-bold mb-4">Let's Connect!</h2>
-                    <p class="text-muted mb-4">
-                        Punya ide proyek, tawaran kolaborasi, atau sekadar ingin berdiskusi seputar eksplorasi *frontend* dan UI/UX? Jangan ragu untuk mengirim pesan.
-                    </p>
-                    
-                    <div class="d-flex flex-column gap-3 mt-5">
-                        <div>
-                            <h6 class="fw-bold mb-1">Email</h6>
-                            <p class="text-muted">charianova47@gmail.com</p>
-                        </div>
-                        <div>
-                            <h6 class="fw-bold mb-1">Location</h6>
-                            <p class="text-muted">Denpasar, Bali, Indonesia</p>
-                        </div>
-                    </div>
-                </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+      <div
+        class="row g-5 bg-white shadow-sm p-4 p-md-5"
+        style="border-radius: 24px;"
+      >
 
-                <div class="col-md-7">
-                    <form>
-                        <div class="mb-3">
-                            <label for="name" class="form-label fw-semibold">Nama Lengkap</label>
-                            <input type="text" class="form-control bg-light border-0 py-2 px-3" id="name" placeholder="Masukkan nama..." style="border-radius: 12px;">
-                        </div>
-                        
-                        <div class="mb-3">
-                            <label for="email" class="form-label fw-semibold">Alamat Email</label>
-                            <input type="email" class="form-control bg-light border-0 py-2 px-3" id="email" placeholder="nama@email.com" style="border-radius: 12px;">
-                        </div>
-                        
-                        <div class="mb-4">
-                            <label for="message" class="form-label fw-semibold">Pesan</label>
-                            <textarea class="form-control bg-light border-0 py-2 px-3" id="message" rows="4" placeholder="Tuliskan pesan di sini..." style="border-radius: 12px;"></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn btn-primary w-100 py-2 fw-bold" style="border-radius: 12px;">Kirim Pesan</button>
-                    </form>
-                </div>
+        <div class="col-md-5">
+          <h2 class="fw-bold mb-4">Let's Connect!</h2>
+          <p class="text-muted mb-4">
+            Punya ide proyek, tawaran kolaborasi, atau sekadar ingin berdiskusi
+            seputar eksplorasi *frontend* dan UI/UX? Jangan ragu untuk mengirim
+            pesan.
+          </p>
 
+          <div class="d-flex flex-column gap-3 mt-5">
+            <div>
+              <h6 class="fw-bold mb-1">Email</h6>
+              <p class="text-muted">charianova47@gmail.com</p>
             </div>
+            <div>
+              <h6 class="fw-bold mb-1">Location</h6>
+              <p class="text-muted">Denpasar, Bali, Indonesia</p>
+            </div>
+          </div>
         </div>
+
+        <div class="col-md-7">
+          <form action="contact" method="post">
+            <div class="mb-3">
+              <label for="name" class="form-label fw-semibold">Nama Lengkap</label>
+              <input
+                type="text"
+                class="form-control bg-light border-0 py-2 px-3"
+                name="name"
+                placeholder="Masukkan nama..."
+                style="border-radius: 12px;"
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold">Alamat Email</label>
+              <input
+                type="email"
+                class="form-control bg-light border-0 py-2 px-3"
+                name="email"
+                placeholder="nama@email.com"
+                style="border-radius: 12px;"
+              />
+            </div>
+
+            <div class="mb-4">
+              <label for="message" class="form-label fw-semibold">Pesan</label>
+              <textarea
+                class="form-control bg-light border-0 py-2 px-3"
+                name="description"
+                id=""
+                rows="4"
+                placeholder="Tuliskan pesan di sini..."
+                style="border-radius: 12px;"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary w-100 py-2 fw-bold"
+              style="border-radius: 12px;"
+            >Kirim Pesan</button>
+          </form>
+        </div>
+
+      </div>
     </div>
+  </div>
 </div>
